@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CACF950817HSPSRD04
+CACF950817HSPSRD04
